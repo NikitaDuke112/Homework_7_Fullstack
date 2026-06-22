@@ -1,0 +1,25 @@
+body {
+    font-size: 20px;
+}
+
+.image-first {
+    float: left;
+}
+
+.image-second {
+    float: right;
+}
+
+.column {
+    float: left;
+    width: 200px;
+}
+
+.element-left {
+    float: left;
+    margin: 0px 5px 0px 0px;
+}
+
+.element-clear {
+    clear: both;
+}

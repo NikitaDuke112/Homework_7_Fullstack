@@ -1,0 +1,13 @@
+.parent {
+    overflow: auto;
+}
+
+.div-left {
+    float: left;
+}
+
+.parent-second {
+    width: 200px;
+    height: 100px;
+    overflow: auto;
+}

@@ -1,0 +1,36 @@
+body {
+    font-size: 20px;
+    height: 2000px;
+}
+
+.lorem-relative {
+    position: relative;
+    left: 20px;
+    top: 10px;
+}
+
+.div-relative {
+    position: relative;
+    height: 100px;
+}
+
+.div-absolute {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+
+.button-fixed {
+    position: fixed;
+    bottom: 100px;
+    left: 0px;
+}
+
+.button-sticky {
+    position: sticky;
+    top: 0px;
+}
+
+.my-info {
+    color: blueviolet;
+}
